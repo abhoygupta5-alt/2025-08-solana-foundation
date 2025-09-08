@@ -1,9 +1,9 @@
 [submodule "zk-elgamal-proof"]
 	path = zk-elgamal-proof
-	url = https://github.com/solana-program/zk-elgamal-proof
+	url = https://github.com/abhoygupta5-alt/zk-elgamal-proof.git
 [submodule "agave"]
 	path = agave
-	url = https://github.com/anza-xyz/agave
+	url = https://github.com/abhoygupta5-alt/agave.git
 [submodule "token-2022"]
 	path = token-2022
-	url = https://github.com/solana-program/token-2022
+	url = https://github.com/abhoygupta5-alt/token-2022.git
